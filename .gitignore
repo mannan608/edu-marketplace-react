@@ -3,3 +3,6 @@
 .env
 /public/build
 /storage/*.key
+
+# Git Auto Commit Generator learned data
+.git-auto-commit/
